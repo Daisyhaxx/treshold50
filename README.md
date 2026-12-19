@@ -1,6 +1,8 @@
-# Threshold50 — Gelir Sınıflandırma, Eşik Optimizasyonu ve Adalet Analizi
+# Threshold50
 
-**AI Takımı · Proje 2 (Makine Öğrenmesine Giriş)** rehberine tam uyumlu olarak geliştirilmiş; **5-Katlı Çapraz Doğrulama**, **Hiperparametre Optimizasyonu (`RandomizedSearchCV`)**, **Sınıf Dengesizliği Ağırlıklandırması (`class_weight` / `scale_pos_weight`)**, **Karar Eşiği (`F1` & `F2`) Analizi** ve **Demografik Adalet (Fairness) İncelemesi** ile zenginleştirilmiş uçtan uca makine öğrenmesi projesi.
+*Veriden Karara: Gelir Sınıflandırması, Eşik Optimizasyonu ve Adalet Analizi*
+
+*KOÜ Yazılım Kulübü AI Takımı · Proje 2 (Machine Learning)*
 
 ---
 
